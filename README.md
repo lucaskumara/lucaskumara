@@ -1,2 +1,3 @@
-### Welcome to my GitHub Profile!
-* My name is Lucas and I am a software developer!
+## Hi, I'm Lucas 🙂
+
+I'm currently working on [stk](https://github.com/lucaskumara/stk)!
